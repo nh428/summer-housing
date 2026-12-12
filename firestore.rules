@@ -1,0 +1,23 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Votes: one doc per person per listing
+    match /votes/{id} {
+      allow read: if true;
+      allow write: if request.resource == null ||
+        (request.resource.data.keys().hasOnly(['person','listingId','vote','rating','ts']) &&
+         request.resource.data.vote in ['love','yes','no','dealbreaker']);
+    }
+    match /comments/{id} {
+      allow read: if true;
+      allow create: if request.resource.data.text is string && request.resource.data.text.size() <= 400;
+      allow update, delete: if false;
+    }
+    match /suggestions/{id} { allow read, write: if true; }
+    match /status/{id}      { allow read, write: if true; }
+    match /custom/{id}      { allow read, write: if true; }
+    match /settings/{id}    { allow read, write: if true; }
+    // Anything else is locked
+    match /{document=**} { allow read, write: if false; }
+  }
+}
