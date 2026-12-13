@@ -16,11 +16,11 @@ window.HOUSE_CONFIG = {
   // While apiKey still says PASTE_..., the site runs in DEMO MODE:
   // votes are only saved in your own browser and nobody else sees them.
   firebase: {
-    apiKey: "PASTE_YOUR_API_KEY_HERE",
-    authDomain: "",
-    projectId: "",
-    storageBucket: "",
-    messagingSenderId: "",
-    appId: ""
+    apiKey: "AIzaSyDYcCA-nFoIgxoYFFeQwgSgJV_lMBQzVD",
+    authDomain: "summer-housing.firebaseapp.com",
+    projectId: "summer-housing",
+    storageBucket: "summer-housing.firebasestorage.app",
+    messagingSenderId: "369270555594",
+    appId: "1:369270555594:web:6a4c1f72405d91e4b10533"
   }
 };
