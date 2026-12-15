@@ -5,7 +5,7 @@
 // ============================================================
 window.HOUSE_CONFIG = {
   // Everyone who can vote. The first screen shows one button per name.
-  people: ["Nate", "Katie", "Krish", "Amisha"],
+  people: ["Nate", "Katie", "Krish", "Amisha", "Kate"],
 
   // The person who can open the Admin dashboard, and the starting PIN.
   // (The PIN can also be changed later from inside the dashboard.)
